@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hokiboss188.com/sitemap.xml
+Sitemap: https://hokibos188.pages.dev/sitemap.xml
